@@ -30,6 +30,7 @@ nav {
 }
 
 nav a {
+    transition:0.3s;
     color: #5D6B6B;
     text-decoration: none;
     margin: 10px;
@@ -37,7 +38,10 @@ nav a {
 }
 
 nav a:hover {
-    color: #F7CBCA;
+    color:white;
+    background-color: #5D6B6B;
+    padding:5px 10px;
+    border-radius:5px;
 }
 
 .container {
@@ -114,4 +118,5 @@ main {
     justify-content: center;
     align-items: center;
 }
+
 
